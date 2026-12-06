@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 42db81e982c874f498e065ec598e0b48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5676246910159773997
+    second: LongGround_0
+  - first:
+      213: 1531919638974291255
+    second: LongGround_1
+  - first:
+      213: 5392947185019078625
+    second: LongGround_2
+  - first:
+      213: -6111469426030407047
+    second: LongGround_3
+  - first:
+      213: -2695060627481622161
+    second: LongGround_4
+  - first:
+      213: -6966410384862946667
+    second: LongGround_5
+  - first:
+      213: 2443020576440528401
+    second: LongGround_6
+  - first:
+      213: -2680660533037479899
+    second: LongGround_7
+  - first:
+      213: 2260702431360161758
+    second: LongGround_8
+  - first:
+      213: 5810068712195719518
+    second: LongGround_9
+  - first:
+      213: 2056478578898956890
+    second: LongGround_10
+  - first:
+      213: -1475616535597943030
+    second: LongGround_11
+  - first:
+      213: 7119282543234340381
+    second: LongGround_12
+  - first:
+      213: -4881223534493382833
+    second: LongGround_13
+  - first:
+      213: -5155766675384472863
+    second: LongGround_14
+  - first:
+      213: 7854522413943292833
+    second: LongGround_15
+  - first:
+      213: 7076263958212083616
+    second: LongGround_16
+  - first:
+      213: -7783538738443235527
+    second: LongGround_17
+  - first:
+      213: 3952194394779310158
+    second: LongGround_18
+  - first:
+      213: -5470267890067812062
+    second: LongGround_19
+  - first:
+      213: 5092437819487788437
+    second: LongGround_20
+  - first:
+      213: 4536651351666462547
+    second: LongGround_21
+  - first:
+      213: 1319285331755378854
+    second: LongGround_22
+  - first:
+      213: -882592466436273015
+    second: LongGround_23
+  - first:
+      213: 6091101118143078220
+    second: LongGround_24
+  - first:
+      213: 711559652100554173
+    second: LongGround_25
+  - first:
+      213: 2123243101829673887
+    second: LongGround_26
+  - first:
+      213: 6844370997156843810
+    second: LongGround_27
+  - first:
+      213: 8379261839244222954
+    second: LongGround_28
+  - first:
+      213: 137014913690179969
+    second: LongGround_29
+  - first:
+      213: 4348524775974361889
+    second: LongGround_30
+  - first:
+      213: -8104443886666275090
+    second: LongGround_31
+  - first:
+      213: -6767477317140440112
+    second: LongGround_32
+  - first:
+      213: -1385651580839414790
+    second: LongGround_33
+  - first:
+      213: 3014882427257678199
+    second: LongGround_34
+  - first:
+      213: -4803788927259911812
+    second: LongGround_35
+  - first:
+      213: 6134414072126070767
+    second: LongGround_36
+  - first:
+      213: -5666991175751475318
+    second: LongGround_37
+  - first:
+      213: -2921368282667178023
+    second: LongGround_38
+  - first:
+      213: -6631376316304296772
+    second: LongGround_39
+  - first:
+      213: -222370342118172099
+    second: LongGround_40
+  - first:
+      213: -2789286155532741277
+    second: LongGround_41
+  - first:
+      213: -6390853680655094761
+    second: LongGround_42
+  - first:
+      213: -5291748065830856882
+    second: LongGround_43
+  - first:
+      213: 3377531118511709201
+    second: LongGround_44
+  - first:
+      213: -5440536751658528370
+    second: LongGround_45
+  - first:
+      213: 9185184527939569737
+    second: LongGround_46
+  - first:
+      213: 5493962064081284920
+    second: LongGround_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LongGround_0
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 2107
+        width: 151
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de948e528be931b0800000000000000
+      internalID: -5676246910159773997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_1
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 2105
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dd1819bc8724510800000000000000
+      internalID: 1531919638974291255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_2
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 2107
+        width: 152
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7418744e897da40800000000000000
+      internalID: 5392947185019078625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_3
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 2105
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9721ccddfe2bf2ba0800000000000000
+      internalID: -6111469426030407047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_4
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 2113
+        width: 155
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6901da63a8399ad0800000000000000
+      internalID: -2695060627481622161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_5
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 2105
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ad6a22aa6525f90800000000000000
+      internalID: -6966410384862946667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1866
+        width: 291
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e25b5454a57e120800000000000000
+      internalID: 2443020576440528401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_7
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1866
+        width: 2254
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52844eca2716ccad0800000000000000
+      internalID: -2680660533037479899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_8
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 1866
+        width: 292
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7951432e0af5f10800000000000000
+      internalID: 2260702431360161758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1709
+        width: 128
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51890fe5b281a050800000000000000
+      internalID: 5810068712195719518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_10
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1703
+        width: 196
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52f87f2f541a8c10800000000000000
+      internalID: 2056478578898956890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_11
+      rect:
+        serializedVersion: 2
+        x: 2153
+        y: 1710
+        width: 107
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07fdfa349e858be0800000000000000
+      internalID: -1475616535597943030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_12
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1709
+        width: 142
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d165f15e0c5ccc260800000000000000
+      internalID: 7119282543234340381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1508
+        width: 291
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47ce35ae09624cb0800000000000000
+      internalID: -4881223534493382833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_14
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1508
+        width: 2254
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea69e076890378b0800000000000000
+      internalID: -5155766675384472863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_15
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 1508
+        width: 292
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a30f6b358ed00d60800000000000000
+      internalID: 7854522413943292833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1336
+        width: 152
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af712e0490f33260800000000000000
+      internalID: 7076263958212083616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_17
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1334
+        width: 210
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f499f91c05bf390800000000000000
+      internalID: -7783538738443235527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_18
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 1334
+        width: 188
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e485c18ccd309d630800000000000000
+      internalID: 3952194394779310158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_19
+      rect:
+        serializedVersion: 2
+        x: 2389
+        y: 1336
+        width: 145
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22158423654b514b0800000000000000
+      internalID: -5470267890067812062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1155
+        width: 291
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d95574739fba640800000000000000
+      internalID: 5092437819487788437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_21
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1155
+        width: 2254
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f00ed3e5c65fe30800000000000000
+      internalID: 4536651351666462547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_22
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 1155
+        width: 292
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8a9a4f40b0f4210800000000000000
+      internalID: 1319285331755378854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_23
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 917
+        width: 105
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c41a4f3d660c3f0800000000000000
+      internalID: -882592466436273015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_24
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 912
+        width: 182
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f17e5e130f78450800000000000000
+      internalID: 6091101118143078220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_25
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 914
+        width: 105
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd34fbcbb7ffd900800000000000000
+      internalID: 711559652100554173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_26
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 912
+        width: 183
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f933b580a56477d10800000000000000
+      internalID: 2123243101829673887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 291
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221158ca8271cfe50800000000000000
+      internalID: 6844370997156843810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_28
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 764
+        width: 2254
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae163206f3e194470800000000000000
+      internalID: 8379261839244222954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_29
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 764
+        width: 292
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1891f6b8656c6e100800000000000000
+      internalID: 137014913690179969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_30
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 507
+        width: 104
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bdfe88e30195c30800000000000000
+      internalID: 4348524775974361889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_31
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 511
+        width: 183
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6ab29693b378f80800000000000000
+      internalID: -8104443886666275090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_32
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 513
+        width: 104
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db94565c371512a0800000000000000
+      internalID: -6767477317140440112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_33
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 511
+        width: 183
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3bb9d8a3d25cce0800000000000000
+      internalID: -1385651580839414790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 361
+        width: 291
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779e244189307d920800000000000000
+      internalID: 3014882427257678199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_35
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 361
+        width: 2254
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79d7b61c63855db0800000000000000
+      internalID: -4803788927259911812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_36
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 361
+        width: 292
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef5b3ad811d12550800000000000000
+      internalID: 6134414072126070767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_37
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 168
+        width: 66
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f5f08fc8dca51b0800000000000000
+      internalID: -5666991175751475318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_38
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 168
+        width: 66
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7a78566073577d0800000000000000
+      internalID: -2921368282667178023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_39
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 168
+        width: 33
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb47eb6ff5e98f3a0800000000000000
+      internalID: -6631376316304296772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_40
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 168
+        width: 43
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ad67d1a5bf9ecf0800000000000000
+      internalID: -222370342118172099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_41
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 168
+        width: 66
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3655e8215077a49d0800000000000000
+      internalID: -2789286155532741277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_42
+      rect:
+        serializedVersion: 2
+        x: 2221
+        y: 168
+        width: 66
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c2e0900702f47a0800000000000000
+      internalID: -6390853680655094761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_43
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 168
+        width: 33
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e479a47cb2fef86b0800000000000000
+      internalID: -5291748065830856882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_44
+      rect:
+        serializedVersion: 2
+        x: 2342
+        y: 168
+        width: 44
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cd7b848a66fde20800000000000000
+      internalID: 3377531118511709201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 291
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819fe946a45f74b0800000000000000
+      internalID: -5440536751658528370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_46
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 2254
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9488048b9a4587f70800000000000000
+      internalID: 9185184527939569737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongGround_47
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 0
+        width: 292
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f690793697e3c40800000000000000
+      internalID: 5493962064081284920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LongGround_0: -5676246910159773997
+      LongGround_1: 1531919638974291255
+      LongGround_10: 2056478578898956890
+      LongGround_11: -1475616535597943030
+      LongGround_12: 7119282543234340381
+      LongGround_13: -4881223534493382833
+      LongGround_14: -5155766675384472863
+      LongGround_15: 7854522413943292833
+      LongGround_16: 7076263958212083616
+      LongGround_17: -7783538738443235527
+      LongGround_18: 3952194394779310158
+      LongGround_19: -5470267890067812062
+      LongGround_2: 5392947185019078625
+      LongGround_20: 5092437819487788437
+      LongGround_21: 4536651351666462547
+      LongGround_22: 1319285331755378854
+      LongGround_23: -882592466436273015
+      LongGround_24: 6091101118143078220
+      LongGround_25: 711559652100554173
+      LongGround_26: 2123243101829673887
+      LongGround_27: 6844370997156843810
+      LongGround_28: 8379261839244222954
+      LongGround_29: 137014913690179969
+      LongGround_3: -6111469426030407047
+      LongGround_30: 4348524775974361889
+      LongGround_31: -8104443886666275090
+      LongGround_32: -6767477317140440112
+      LongGround_33: -1385651580839414790
+      LongGround_34: 3014882427257678199
+      LongGround_35: -4803788927259911812
+      LongGround_36: 6134414072126070767
+      LongGround_37: -5666991175751475318
+      LongGround_38: -2921368282667178023
+      LongGround_39: -6631376316304296772
+      LongGround_4: -2695060627481622161
+      LongGround_40: -222370342118172099
+      LongGround_41: -2789286155532741277
+      LongGround_42: -6390853680655094761
+      LongGround_43: -5291748065830856882
+      LongGround_44: 3377531118511709201
+      LongGround_45: -5440536751658528370
+      LongGround_46: 9185184527939569737
+      LongGround_47: 5493962064081284920
+      LongGround_5: -6966410384862946667
+      LongGround_6: 2443020576440528401
+      LongGround_7: -2680660533037479899
+      LongGround_8: 2260702431360161758
+      LongGround_9: 5810068712195719518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
