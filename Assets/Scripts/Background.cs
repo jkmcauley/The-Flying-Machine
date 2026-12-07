@@ -20,10 +20,15 @@ public class Background : MonoBehaviour
     [SerializeField] private bool _autoScroll;
     [SerializeField, Min(0f)] private float _worldScrollSpeed = 4f;
 
+    [Header("Pull neighboring copies together to close a seam")]
+    [SerializeField, Min(0f)] private float _xOverlap;
+
     private Vector3 _startingCameraPosition;
     private Vector3 _startingLayerPosition;
     private float _tileWidth;
     private float _scrollOffset;
+
+    public float WorldSpeed => _autoScroll ? _worldScrollSpeed * _movementMultiplier : 0f;
 
     private void OnEnable()
     {
@@ -83,18 +88,18 @@ public class Background : MonoBehaviour
 
         _startingCameraPosition = _gameCamera.position;
         _startingLayerPosition = transform.position;
-        _tileWidth = original.bounds.size.x;
 
-        if (_tileWidth <= 0f)
+        float localStep = LocalStep(original);
+        if (localStep <= 0f)
         {
             Debug.LogError("The background needs a width greater than zero.", this);
             enabled = false;
             return;
         }
 
-        float localWidth = original.localBounds.size.x;
-        CreateTile(original, -localWidth, "Tile -1");
-        CreateTile(original, localWidth, "Tile 1");
+        _tileWidth = localStep * Mathf.Abs(transform.lossyScale.x);
+        CreateTile(original, -localStep, "Tile -1");
+        CreateTile(original, localStep, "Tile 1");
     }
 
 #if UNITY_EDITOR
@@ -111,8 +116,8 @@ public class Background : MonoBehaviour
         if (original.sprite != sprite)
             original.sprite = sprite;
 
-        float localWidth = original.localBounds.size.x;
-        if (localWidth <= 0f)
+        float localStep = LocalStep(original);
+        if (localStep <= 0f)
             return;
 
         RemoveGeneratedTiles();
@@ -123,7 +128,7 @@ public class Background : MonoBehaviour
             if (i == 0)
                 continue;
 
-            CreateTile(original, localWidth * i, "Tile " + i);
+            CreateTile(original, localStep * i, "Tile " + i);
         }
     }
 #endif
@@ -163,6 +168,24 @@ public class Background : MonoBehaviour
         copy.flipY = original.flipY;
         copy.sortingLayerID = original.sortingLayerID;
         copy.sortingOrder = original.sortingOrder;
+
+        BoxCollider2D source = original.GetComponent<BoxCollider2D>();
+        if (source == null)
+            return;
+
+        BoxCollider2D collider = tile.AddComponent<BoxCollider2D>();
+        collider.offset = source.offset;
+        collider.size = source.size;
+        collider.isTrigger = source.isTrigger;
+        collider.sharedMaterial = source.sharedMaterial;
+    }
+
+    private float LocalStep(SpriteRenderer original)
+    {
+        if (original.sprite == null)
+            return 0f;
+
+        return Mathf.Max(0.01f, original.sprite.bounds.size.x - _xOverlap);
     }
 
     private void LateUpdate()

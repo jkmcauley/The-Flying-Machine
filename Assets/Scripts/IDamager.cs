@@ -1,4 +1,4 @@
-public interface IDamage
+public interface IDamager
 {
     int Damage { get; }
 }

@@ -22,6 +22,14 @@ namespace Project.Managers
     {
         public GameState CurrentState { get; private set; }
         public int Score { get; private set; }
+
+        public void AddScore(int points)
+        {
+            if (points <= 0)
+                return;
+
+            Score += points;
+        }
         public const int MaxLives = 4;
         public int Lives { get; private set; } = 3;
         public bool WaitingForStart { get; private set; }
