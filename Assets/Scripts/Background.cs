@@ -28,7 +28,11 @@ public class Background : MonoBehaviour
     private float _tileWidth;
     private float _scrollOffset;
 
-    public float WorldSpeed => _autoScroll ? _worldScrollSpeed * _movementMultiplier : 0f;
+    public static float SpeedMultiplier { get; set; } = 1f;
+    public static float DifficultyMultiplier { get; set; } = 1f;
+    public static bool RunFrozen { get; set; }
+
+    public float WorldSpeed => RunFrozen || !_autoScroll ? 0f : _worldScrollSpeed * _movementMultiplier * SpeedMultiplier * DifficultyMultiplier;
 
     private void OnEnable()
     {
@@ -190,13 +194,13 @@ public class Background : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (!Application.isPlaying || _gameCamera == null)
+        if (!Application.isPlaying || _gameCamera == null || RunFrozen)
             return;
 
         Vector3 cameraTravel = _gameCamera.position - _startingCameraPosition;
 
         if (_autoScroll)
-            _scrollOffset += _worldScrollSpeed * _movementMultiplier * Time.deltaTime;
+            _scrollOffset += _worldScrollSpeed * _movementMultiplier * SpeedMultiplier * DifficultyMultiplier * Time.deltaTime;
         else
             _scrollOffset = cameraTravel.x * _movementMultiplier;
 

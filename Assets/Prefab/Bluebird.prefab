@@ -106,6 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bird
   _damage: 10
+  _soundRange: 30
   _birdType: 2
 --- !u!95 &6433472242417171257
 Animator:

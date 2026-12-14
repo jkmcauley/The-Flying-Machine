@@ -93,6 +93,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bat
   _damage: 10
+  _soundRange: 30
 --- !u!1 &3401290304193188179
 GameObject:
   m_ObjectHideFlags: 0

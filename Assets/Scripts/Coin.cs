@@ -1,4 +1,4 @@
-using Project.Managers;
+using Project.Architecture;
 using UnityEngine;
 
 public class Coin : MonoBehaviour, ICollectable
@@ -37,8 +37,10 @@ public class Coin : MonoBehaviour, ICollectable
 
         _collected = true;
 
-        if (GameManager.Instance != null)
-            GameManager.Instance.AddScore(_points);
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayCoinBonus();
+
+        GameEvents.TriggerPlayerScoreChanged(_points);
 
         Destroy(gameObject);
     }

@@ -14,6 +14,7 @@ public class CameraFollow : MonoBehaviour
     private float _birdStartY;
     private float _cameraStartY;
     private Vector3 _birdStartScale;
+    private PlayerPower _power;
 
     private void Start()
     {
@@ -25,11 +26,12 @@ public class CameraFollow : MonoBehaviour
         _birdStartY = _bird.position.y;
         _cameraStartY = transform.position.y;
         _birdStartScale = _bird.localScale;
+        _power = _bird.GetComponent<PlayerPower>();
     }
 
     private void LateUpdate()
     {
-        if (_bird == null)
+        if (_bird == null || Background.RunFrozen)
             return;
 
         float climbed = _bird.position.y - _birdStartY;
@@ -45,6 +47,8 @@ public class CameraFollow : MonoBehaviour
 
         float blend = _shrinkOverHeight <= 0f ? 1f : Mathf.Clamp01(Mathf.Max(0f, climbed) / _shrinkOverHeight);
         float scale = Mathf.Lerp(1f, _highAltitudeScale, blend);
+        if (_power != null && _power.IsPowered)
+            scale *= 1.2f;
         _bird.localScale = _birdStartScale * scale;
     }
 

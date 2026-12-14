@@ -82,18 +82,24 @@ namespace Project.Core
 
         private void InitializeSystems()
         {
-            if (FindAnyObjectByType<GameManager>() != null)
-                return;
+            if (FindAnyObjectByType<GameManager>() == null)
+            {
+                GameObject systemsFolder = GameObject.Find("--- SYSTEMS ---");
+                GameObject gm = _gameManagerPrefab != null
+                    ? Instantiate(_gameManagerPrefab)
+                    : new GameObject();
+                if (gm.GetComponent<GameManager>() == null)
+                    gm.AddComponent<GameManager>();
+                gm.name = "P_GameManager";
+                if (systemsFolder != null)
+                    gm.transform.SetParent(systemsFolder.transform);
+            }
 
-            GameObject systemsFolder = GameObject.Find("--- SYSTEMS ---");
-            GameObject gm = _gameManagerPrefab != null
-                ? Instantiate(_gameManagerPrefab)
-                : new GameObject();
-            if (gm.GetComponent<GameManager>() == null)
-                gm.AddComponent<GameManager>();
-            gm.name = "P_GameManager";
-            if (systemsFolder != null)
-                gm.transform.SetParent(systemsFolder.transform);
+            if (FindAnyObjectByType<UIManager>() == null)
+                new GameObject("UIManager").AddComponent<UIManager>();
+
+            if (FindAnyObjectByType<DamagePro>() == null)
+                new GameObject("DamagePro").AddComponent<DamagePro>();
         }
     }
 }

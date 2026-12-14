@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 476199993077b40879c9acc02c589a63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3310805071673824839
+    second: __flying_bomb_blue_flying_with_up_down_motion_0
+  - first:
+      213: 8974486564965384614
+    second: __flying_bomb_blue_flying_with_up_down_motion_1
+  - first:
+      213: 8331962253347980114
+    second: __flying_bomb_blue_flying_with_up_down_motion_2
+  - first:
+      213: 1151643649734971924
+    second: __flying_bomb_blue_flying_with_up_down_motion_3
+  - first:
+      213: -1725891152367292708
+    second: __flying_bomb_blue_flying_with_up_down_motion_4
+  - first:
+      213: -6692852524230477124
+    second: __flying_bomb_blue_flying_with_up_down_motion_5
+  - first:
+      213: -7646317923350980524
+    second: __flying_bomb_blue_flying_with_up_down_motion_6
+  - first:
+      213: -8249231795189884013
+    second: __flying_bomb_blue_flying_with_up_down_motion_7
+  - first:
+      213: 3978675756435738319
+    second: __flying_bomb_blue_flying_with_up_down_motion_8
+  - first:
+      213: -5474036987337632455
+    second: __flying_bomb_blue_flying_with_up_down_motion_9
+  - first:
+      213: -2455771586963639756
+    second: __flying_bomb_blue_flying_with_up_down_motion_10
+  - first:
+      213: -3956813411581589162
+    second: __flying_bomb_blue_flying_with_up_down_motion_11
+  - first:
+      213: 8376157170794277307
+    second: __flying_bomb_blue_flying_with_up_down_motion_12
+  - first:
+      213: 5771066861752133010
+    second: __flying_bomb_blue_flying_with_up_down_motion_13
+  - first:
+      213: 1541341747483918560
+    second: __flying_bomb_blue_flying_with_up_down_motion_14
+  - first:
+      213: 3722634075640543470
+    second: __flying_bomb_blue_flying_with_up_down_motion_15
+  - first:
+      213: 6359367751751715517
+    second: __flying_bomb_blue_flying_with_up_down_motion_16
+  - first:
+      213: -8154732163232556868
+    second: __flying_bomb_blue_flying_with_up_down_motion_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1078
+        width: 816
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7461ea9dba752fd20800000000000000
+      internalID: 3310805071673824839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_1
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1777
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a107426bf7cb8c70800000000000000
+      internalID: 8974486564965384614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_2
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1782
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25305c8568311a370800000000000000
+      internalID: 8331962253347980114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_3
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1075
+        width: 877
+        height: 670
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412994a3cc57bff00800000000000000
+      internalID: 1151643649734971924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_4
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1732
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde682e14276c08e0800000000000000
+      internalID: -1725891152367292708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_5
+      rect:
+        serializedVersion: 2
+        x: 4402
+        y: 1228
+        width: 980
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba7a27e6163e13a0800000000000000
+      internalID: -6692852524230477124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_6
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 1693
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45856f25c52d2e590800000000000000
+      internalID: -7646317923350980524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_7
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1131
+        width: 894
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b59d97367d48d80800000000000000
+      internalID: -8249231795189884013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_8
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 1704
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce8fc24588173730800000000000000
+      internalID: 3978675756435738319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_9
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1564
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935146adc505804b0800000000000000
+      internalID: -5474036987337632455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_10
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 1243
+        width: 927
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f88db0c85bedd0800000000000000
+      internalID: -2455771586963639756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_11
+      rect:
+        serializedVersion: 2
+        x: 4230
+        y: 1578
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6598d209a239619c0800000000000000
+      internalID: -3956813411581589162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_12
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 213
+        width: 683
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9a80c61961e3470800000000000000
+      internalID: 8376157170794277307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_13
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 213
+        width: 787
+        height: 691
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295a3cdfbb2f61050800000000000000
+      internalID: 5771066861752133010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_14
+      rect:
+        serializedVersion: 2
+        x: 2298
+        y: 213
+        width: 861
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e042482722f36510800000000000000
+      internalID: 1541341747483918560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_15
+      rect:
+        serializedVersion: 2
+        x: 4359
+        y: 289
+        width: 1029
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8b15be7f379a330800000000000000
+      internalID: 3722634075640543470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_16
+      rect:
+        serializedVersion: 2
+        x: 5168
+        y: 724
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba4c3fd643014850800000000000000
+      internalID: 6359367751751715517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_blue_flying_with_up_down_motion_17
+      rect:
+        serializedVersion: 2
+        x: 3305
+        y: 251
+        width: 1001
+        height: 455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8121c9d4294de80800000000000000
+      internalID: -8154732163232556868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __flying_bomb_blue_flying_with_up_down_motion_0: 3310805071673824839
+      __flying_bomb_blue_flying_with_up_down_motion_1: 8974486564965384614
+      __flying_bomb_blue_flying_with_up_down_motion_10: -2455771586963639756
+      __flying_bomb_blue_flying_with_up_down_motion_11: -3956813411581589162
+      __flying_bomb_blue_flying_with_up_down_motion_12: 8376157170794277307
+      __flying_bomb_blue_flying_with_up_down_motion_13: 5771066861752133010
+      __flying_bomb_blue_flying_with_up_down_motion_14: 1541341747483918560
+      __flying_bomb_blue_flying_with_up_down_motion_15: 3722634075640543470
+      __flying_bomb_blue_flying_with_up_down_motion_16: 6359367751751715517
+      __flying_bomb_blue_flying_with_up_down_motion_17: -8154732163232556868
+      __flying_bomb_blue_flying_with_up_down_motion_2: 8331962253347980114
+      __flying_bomb_blue_flying_with_up_down_motion_3: 1151643649734971924
+      __flying_bomb_blue_flying_with_up_down_motion_4: -1725891152367292708
+      __flying_bomb_blue_flying_with_up_down_motion_5: -6692852524230477124
+      __flying_bomb_blue_flying_with_up_down_motion_6: -7646317923350980524
+      __flying_bomb_blue_flying_with_up_down_motion_7: -8249231795189884013
+      __flying_bomb_blue_flying_with_up_down_motion_8: 3978675756435738319
+      __flying_bomb_blue_flying_with_up_down_motion_9: -5474036987337632455
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

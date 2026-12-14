@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: a33aabdac28af4081992ce5e90161fc9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3052548034390021733
+    second: __flying_bomb_green_flying_0
+  - first:
+      213: 184589263517932331
+    second: __flying_bomb_green_flying_1
+  - first:
+      213: -4688743736709316507
+    second: __flying_bomb_green_flying_2
+  - first:
+      213: 5166233649973172211
+    second: __flying_bomb_green_flying_3
+  - first:
+      213: -6887928695420174618
+    second: __flying_bomb_green_flying_4
+  - first:
+      213: 6499665129757515050
+    second: __flying_bomb_green_flying_5
+  - first:
+      213: 698826946994689987
+    second: __flying_bomb_green_flying_6
+  - first:
+      213: 500394961889625795
+    second: __flying_bomb_green_flying_7
+  - first:
+      213: -1231341563613367987
+    second: __flying_bomb_green_flying_8
+  - first:
+      213: -7493118831298862233
+    second: __flying_bomb_green_flying_9
+  - first:
+      213: -7102613230315096271
+    second: __flying_bomb_green_flying_10
+  - first:
+      213: -1259543337314446443
+    second: __flying_bomb_green_flying_11
+  - first:
+      213: -7602292132081733718
+    second: __flying_bomb_green_flying_12
+  - first:
+      213: -4060844627650779345
+    second: __flying_bomb_green_flying_13
+  - first:
+      213: -6586773106374009253
+    second: __flying_bomb_green_flying_14
+  - first:
+      213: -3570693347685541678
+    second: __flying_bomb_green_flying_15
+  - first:
+      213: -2294160150342232890
+    second: __flying_bomb_green_flying_16
+  - first:
+      213: -314363610764897570
+    second: __flying_bomb_green_flying_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1010
+        width: 816
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56652a1a344dc5a20800000000000000
+      internalID: 3052548034390021733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_1
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1714
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b565905facf8200800000000000000
+      internalID: 184589263517932331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_2
+      rect:
+        serializedVersion: 2
+        x: 4402
+        y: 1251
+        width: 980
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5608a9ad96c3eeeb0800000000000000
+      internalID: -4688743736709316507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_3
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1034
+        width: 877
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7125df12622b740800000000000000
+      internalID: 5166233649973172211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_4
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1687
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eeb24768592960a0800000000000000
+      internalID: -6887928695420174618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_5
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 1682
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d9032bff2733a50800000000000000
+      internalID: 6499665129757515050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_6
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 1648
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7d61fd76bb2b900800000000000000
+      internalID: 698826946994689987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_7
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1117
+        width: 894
+        height: 565
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c683de0192c1f600800000000000000
+      internalID: 500394961889625795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_8
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 1251
+        width: 926
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41b6af2f5569eee0800000000000000
+      internalID: -1231341563613367987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_9
+      rect:
+        serializedVersion: 2
+        x: 4230
+        y: 1579
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76324a88f18130890800000000000000
+      internalID: -7493118831298862233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_10
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1496
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1373416f5e27e6d90800000000000000
+      internalID: -7102613230315096271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 259
+        width: 683
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59399201204358ee0800000000000000
+      internalID: -1259543337314446443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_12
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 259
+        width: 787
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf6584a59b3f7690800000000000000
+      internalID: -7602292132081733718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_13
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 259
+        width: 863
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2762d0935bf4a7c0800000000000000
+      internalID: -4060844627650779345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_14
+      rect:
+        serializedVersion: 2
+        x: 3305
+        y: 259
+        width: 1001
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e1b7a02c41794a0800000000000000
+      internalID: -6586773106374009253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_15
+      rect:
+        serializedVersion: 2
+        x: 4025
+        y: 690
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d85a519159527ec0800000000000000
+      internalID: -3570693347685541678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_16
+      rect:
+        serializedVersion: 2
+        x: 4359
+        y: 257
+        width: 1028
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c49efc8f718920e0800000000000000
+      internalID: -2294160150342232890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_green_flying_17
+      rect:
+        serializedVersion: 2
+        x: 5168
+        y: 695
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed29c0a26f723abf0800000000000000
+      internalID: -314363610764897570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __flying_bomb_green_flying_0: 3052548034390021733
+      __flying_bomb_green_flying_1: 184589263517932331
+      __flying_bomb_green_flying_10: -7102613230315096271
+      __flying_bomb_green_flying_11: -1259543337314446443
+      __flying_bomb_green_flying_12: -7602292132081733718
+      __flying_bomb_green_flying_13: -4060844627650779345
+      __flying_bomb_green_flying_14: -6586773106374009253
+      __flying_bomb_green_flying_15: -3570693347685541678
+      __flying_bomb_green_flying_16: -2294160150342232890
+      __flying_bomb_green_flying_17: -314363610764897570
+      __flying_bomb_green_flying_2: -4688743736709316507
+      __flying_bomb_green_flying_3: 5166233649973172211
+      __flying_bomb_green_flying_4: -6887928695420174618
+      __flying_bomb_green_flying_5: 6499665129757515050
+      __flying_bomb_green_flying_6: 698826946994689987
+      __flying_bomb_green_flying_7: 500394961889625795
+      __flying_bomb_green_flying_8: -1231341563613367987
+      __flying_bomb_green_flying_9: -7493118831298862233
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

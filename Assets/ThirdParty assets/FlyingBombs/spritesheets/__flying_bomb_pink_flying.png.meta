@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 26201fb3fc0e743eea4a0f87e05efb29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6169299224701284922
+    second: __flying_bomb_pink_flying_0
+  - first:
+      213: -8011363235776410486
+    second: __flying_bomb_pink_flying_1
+  - first:
+      213: -423767571304640808
+    second: __flying_bomb_pink_flying_2
+  - first:
+      213: 2001163772366278252
+    second: __flying_bomb_pink_flying_3
+  - first:
+      213: -3414358723303438647
+    second: __flying_bomb_pink_flying_4
+  - first:
+      213: -3644483681601786342
+    second: __flying_bomb_pink_flying_5
+  - first:
+      213: -6323888579647305044
+    second: __flying_bomb_pink_flying_6
+  - first:
+      213: 1396070702634295845
+    second: __flying_bomb_pink_flying_7
+  - first:
+      213: 8649748904858344329
+    second: __flying_bomb_pink_flying_8
+  - first:
+      213: -4824875544375000488
+    second: __flying_bomb_pink_flying_9
+  - first:
+      213: -3593396981858931619
+    second: __flying_bomb_pink_flying_10
+  - first:
+      213: 630094077381557778
+    second: __flying_bomb_pink_flying_11
+  - first:
+      213: -7232259810412964939
+    second: __flying_bomb_pink_flying_12
+  - first:
+      213: 564024669670491496
+    second: __flying_bomb_pink_flying_13
+  - first:
+      213: 3853634208842522905
+    second: __flying_bomb_pink_flying_14
+  - first:
+      213: 8111783336215930923
+    second: __flying_bomb_pink_flying_15
+  - first:
+      213: 8025964415941774906
+    second: __flying_bomb_pink_flying_16
+  - first:
+      213: -267927375829233064
+    second: __flying_bomb_pink_flying_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1010
+        width: 816
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd469e9a0f326aa0800000000000000
+      internalID: -6169299224701284922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_1
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1714
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c4ce4459be1d090800000000000000
+      internalID: -8011363235776410486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_2
+      rect:
+        serializedVersion: 2
+        x: 4402
+        y: 1251
+        width: 980
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de8e0d93a97e1af0800000000000000
+      internalID: -423767571304640808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_3
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1034
+        width: 877
+        height: 665
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ec54d29df85cb10800000000000000
+      internalID: 2001163772366278252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_4
+      rect:
+        serializedVersion: 2
+        x: 1922
+        y: 1687
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c60eb9c4d2cd90d0800000000000000
+      internalID: -3414358723303438647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_5
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 1682
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1eea60a6613c6dc0800000000000000
+      internalID: -3644483681601786342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_6
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 1648
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa09fa97d80d38a0800000000000000
+      internalID: -6323888579647305044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_7
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1117
+        width: 894
+        height: 565
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522e8d748e6df5310800000000000000
+      internalID: 1396070702634295845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_8
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 1251
+        width: 926
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bd766fcc41a0870800000000000000
+      internalID: 8649748904858344329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_9
+      rect:
+        serializedVersion: 2
+        x: 4230
+        y: 1579
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8520f0471499a0db0800000000000000
+      internalID: -4824875544375000488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_10
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1496
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c665fcb70b12ec0800000000000000
+      internalID: -3593396981858931619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 259
+        width: 683
+        height: 722
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21eb769993b8eb800800000000000000
+      internalID: 630094077381557778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_12
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 259
+        width: 787
+        height: 674
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b35005450ad1ab90800000000000000
+      internalID: -7232259810412964939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_13
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 259
+        width: 863
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8654440e271d3d700800000000000000
+      internalID: 564024669670491496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_14
+      rect:
+        serializedVersion: 2
+        x: 3305
+        y: 259
+        width: 1001
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9112a5045ebda7530800000000000000
+      internalID: 3853634208842522905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_15
+      rect:
+        serializedVersion: 2
+        x: 4025
+        y: 690
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28651a57f7d29070800000000000000
+      internalID: 8111783336215930923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_16
+      rect:
+        serializedVersion: 2
+        x: 4359
+        y: 257
+        width: 1028
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e8228ec14f16f60800000000000000
+      internalID: 8025964415941774906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_pink_flying_17
+      rect:
+        serializedVersion: 2
+        x: 5168
+        y: 695
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8529812a871284cf0800000000000000
+      internalID: -267927375829233064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __flying_bomb_pink_flying_0: -6169299224701284922
+      __flying_bomb_pink_flying_1: -8011363235776410486
+      __flying_bomb_pink_flying_10: -3593396981858931619
+      __flying_bomb_pink_flying_11: 630094077381557778
+      __flying_bomb_pink_flying_12: -7232259810412964939
+      __flying_bomb_pink_flying_13: 564024669670491496
+      __flying_bomb_pink_flying_14: 3853634208842522905
+      __flying_bomb_pink_flying_15: 8111783336215930923
+      __flying_bomb_pink_flying_16: 8025964415941774906
+      __flying_bomb_pink_flying_17: -267927375829233064
+      __flying_bomb_pink_flying_2: -423767571304640808
+      __flying_bomb_pink_flying_3: 2001163772366278252
+      __flying_bomb_pink_flying_4: -3414358723303438647
+      __flying_bomb_pink_flying_5: -3644483681601786342
+      __flying_bomb_pink_flying_6: -6323888579647305044
+      __flying_bomb_pink_flying_7: 1396070702634295845
+      __flying_bomb_pink_flying_8: 8649748904858344329
+      __flying_bomb_pink_flying_9: -4824875544375000488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

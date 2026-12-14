@@ -1,0 +1,1872 @@
+fileFormatVersion: 2
+guid: c08626f03bb154cfba0f4d3a49e34518
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2225097438514367277
+    second: __flying_bomb_red_explode_0
+  - first:
+      213: 1309967269067206484
+    second: __flying_bomb_red_explode_1
+  - first:
+      213: -7071875376060581210
+    second: __flying_bomb_red_explode_2
+  - first:
+      213: -2878930978057307952
+    second: __flying_bomb_red_explode_3
+  - first:
+      213: -6100526658607785594
+    second: __flying_bomb_red_explode_4
+  - first:
+      213: -7408033440744484231
+    second: __flying_bomb_red_explode_5
+  - first:
+      213: -7851513123052972187
+    second: __flying_bomb_red_explode_6
+  - first:
+      213: -8065017352216422624
+    second: __flying_bomb_red_explode_7
+  - first:
+      213: 5804768731179212691
+    second: __flying_bomb_red_explode_8
+  - first:
+      213: 1652763827440199458
+    second: __flying_bomb_red_explode_9
+  - first:
+      213: -9102661155103311086
+    second: __flying_bomb_red_explode_10
+  - first:
+      213: 8268222729685090122
+    second: __flying_bomb_red_explode_11
+  - first:
+      213: 8278709774446809114
+    second: __flying_bomb_red_explode_12
+  - first:
+      213: 8874553413011568702
+    second: __flying_bomb_red_explode_13
+  - first:
+      213: -6932175330775809299
+    second: __flying_bomb_red_explode_14
+  - first:
+      213: 7879280272854162349
+    second: __flying_bomb_red_explode_15
+  - first:
+      213: 5455335269471968089
+    second: __flying_bomb_red_explode_16
+  - first:
+      213: 225153049290732176
+    second: __flying_bomb_red_explode_17
+  - first:
+      213: 881219171124423186
+    second: __flying_bomb_red_explode_18
+  - first:
+      213: 2860470624703202272
+    second: __flying_bomb_red_explode_19
+  - first:
+      213: -6554042342378204635
+    second: __flying_bomb_red_explode_20
+  - first:
+      213: 2951831895462601477
+    second: __flying_bomb_red_explode_21
+  - first:
+      213: -2835519117424522168
+    second: __flying_bomb_red_explode_22
+  - first:
+      213: -7815092026893406066
+    second: __flying_bomb_red_explode_23
+  - first:
+      213: -3493707328661215895
+    second: __flying_bomb_red_explode_24
+  - first:
+      213: 370776861422315528
+    second: __flying_bomb_red_explode_25
+  - first:
+      213: 298224677414641868
+    second: __flying_bomb_red_explode_26
+  - first:
+      213: 3659558480414477584
+    second: __flying_bomb_red_explode_27
+  - first:
+      213: -1516728237529533747
+    second: __flying_bomb_red_explode_28
+  - first:
+      213: -4413719922509762428
+    second: __flying_bomb_red_explode_29
+  - first:
+      213: -7281979821709969108
+    second: __flying_bomb_red_explode_30
+  - first:
+      213: -6858044151808338926
+    second: __flying_bomb_red_explode_31
+  - first:
+      213: -3691810318416236445
+    second: __flying_bomb_red_explode_32
+  - first:
+      213: -3162149884806306059
+    second: __flying_bomb_red_explode_33
+  - first:
+      213: 7286372684533531680
+    second: __flying_bomb_red_explode_34
+  - first:
+      213: 4097337811341161012
+    second: __flying_bomb_red_explode_35
+  - first:
+      213: -3259101054573990605
+    second: __flying_bomb_red_explode_36
+  - first:
+      213: 5095028443998218805
+    second: __flying_bomb_red_explode_37
+  - first:
+      213: -6528739037898320766
+    second: __flying_bomb_red_explode_38
+  - first:
+      213: 7329849496218669858
+    second: __flying_bomb_red_explode_39
+  - first:
+      213: -934913396128353599
+    second: __flying_bomb_red_explode_40
+  - first:
+      213: 2381613392526240369
+    second: __flying_bomb_red_explode_41
+  - first:
+      213: -3924676824789903605
+    second: __flying_bomb_red_explode_42
+  - first:
+      213: -8504524388198789331
+    second: __flying_bomb_red_explode_43
+  - first:
+      213: -748215210522400112
+    second: __flying_bomb_red_explode_44
+  - first:
+      213: -5410470499287635685
+    second: __flying_bomb_red_explode_45
+  - first:
+      213: 8284441998579636763
+    second: __flying_bomb_red_explode_46
+  - first:
+      213: 3319865694494832088
+    second: __flying_bomb_red_explode_47
+  - first:
+      213: -1333133799414630506
+    second: __flying_bomb_red_explode_48
+  - first:
+      213: -6441088325361022152
+    second: __flying_bomb_red_explode_49
+  - first:
+      213: 9098985238260211126
+    second: __flying_bomb_red_explode_50
+  - first:
+      213: 3218541424585112390
+    second: __flying_bomb_red_explode_51
+  - first:
+      213: 830900058637710234
+    second: __flying_bomb_red_explode_52
+  - first:
+      213: 2198917552183175663
+    second: __flying_bomb_red_explode_53
+  - first:
+      213: 6144784849127877375
+    second: __flying_bomb_red_explode_54
+  - first:
+      213: 6862207152981633065
+    second: __flying_bomb_red_explode_55
+  - first:
+      213: -2305285198966977969
+    second: __flying_bomb_red_explode_56
+  - first:
+      213: -7476586624556643454
+    second: __flying_bomb_red_explode_57
+  - first:
+      213: -7094803456986076601
+    second: __flying_bomb_red_explode_58
+  - first:
+      213: 8440543766804675820
+    second: __flying_bomb_red_explode_59
+  - first:
+      213: -1688889907082241281
+    second: __flying_bomb_red_explode_60
+  - first:
+      213: -6925670109213067467
+    second: __flying_bomb_red_explode_61
+  - first:
+      213: -4455578119285225930
+    second: __flying_bomb_red_explode_62
+  - first:
+      213: 8350153693879770792
+    second: __flying_bomb_red_explode_63
+  - first:
+      213: 4643952769797510871
+    second: __flying_bomb_red_explode_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1010
+        width: 816
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bc74dc45221ee10800000000000000
+      internalID: 2225097438514367277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_1
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1714
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fa32c6a40fd2210800000000000000
+      internalID: 1309967269067206484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1239
+        width: 1039
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab31a50d6abdd90800000000000000
+      internalID: -7071875376060581210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_3
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 1714
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8b608578bfb08d0800000000000000
+      internalID: -2878930978057307952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_4
+      rect:
+        serializedVersion: 2
+        x: 4595
+        y: 1522
+        width: 111
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689d1e27353965ba0800000000000000
+      internalID: -6100526658607785594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_5
+      rect:
+        serializedVersion: 2
+        x: 4655
+        y: 1186
+        width: 602
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972d538c5d0613990800000000000000
+      internalID: -7408033440744484231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_6
+      rect:
+        serializedVersion: 2
+        x: 4809
+        y: 1586
+        width: 60
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5671c17e962d90390800000000000000
+      internalID: -7851513123052972187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_7
+      rect:
+        serializedVersion: 2
+        x: 5043
+        y: 1509
+        width: 97
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02757cdc27d431090800000000000000
+      internalID: -8065017352216422624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_8
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1496
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f5b31f76eae8050800000000000000
+      internalID: 5804768731179212691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_9
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 1299
+        width: 297
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2272030c1fbcfe610800000000000000
+      internalID: 1652763827440199458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_10
+      rect:
+        serializedVersion: 2
+        x: 3643
+        y: 1299
+        width: 297
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bf15b48e9dca180800000000000000
+      internalID: -9102661155103311086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_11
+      rect:
+        serializedVersion: 2
+        x: 3864
+        y: 1212
+        width: 370
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fb0b604c0aeb270800000000000000
+      internalID: 8268222729685090122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_12
+      rect:
+        serializedVersion: 2
+        x: 4531
+        y: 1296
+        width: 133
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10d4786da2e3e270800000000000000
+      internalID: 8278709774446809114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_13
+      rect:
+        serializedVersion: 2
+        x: 4673
+        y: 1116
+        width: 214
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f8ca4f4fb82b70800000000000000
+      internalID: 8874553413011568702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_14
+      rect:
+        serializedVersion: 2
+        x: 4939
+        y: 1152
+        width: 40
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2c160d347fbcf90800000000000000
+      internalID: -6932175330775809299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_15
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 681
+        width: 35
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab173579a3d85d60800000000000000
+      internalID: 7879280272854162349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_16
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 739
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b5983268e35bb40800000000000000
+      internalID: 5455335269471968089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_17
+      rect:
+        serializedVersion: 2
+        x: 4007
+        y: 489
+        width: 237
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092f1136187ef1300800000000000000
+      internalID: 225153049290732176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_18
+      rect:
+        serializedVersion: 2
+        x: 4191
+        y: 722
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21aa220da28ba3c00800000000000000
+      internalID: 881219171124423186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_19
+      rect:
+        serializedVersion: 2
+        x: 5089
+        y: 489
+        width: 237
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3cfd3b0ee62b720800000000000000
+      internalID: 2860470624703202272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_20
+      rect:
+        serializedVersion: 2
+        x: 5273
+        y: 722
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5229da3e63d5b05a0800000000000000
+      internalID: -6554042342378204635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_21
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 595
+        width: 122
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50367bd287307f820800000000000000
+      internalID: 2951831895462601477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_22
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 658
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c051cc26636a8d0800000000000000
+      internalID: -2835519117424522168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_23
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 429
+        width: 273
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80f70a25373b8390800000000000000
+      internalID: -7815092026893406066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_24
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 580
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96528fde1bbd38fc0800000000000000
+      internalID: -3493707328661215895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_25
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 425
+        width: 289
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808e20c4793452500800000000000000
+      internalID: 370776861422315528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_26
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 614
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc02e8893c1832400800000000000000
+      internalID: 298224677414641868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_27
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 602
+        width: 160
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d8fdb7c0d59c230800000000000000
+      internalID: 3659558480414477584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_28
+      rect:
+        serializedVersion: 2
+        x: 3728
+        y: 625
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc27f3534bf73fae0800000000000000
+      internalID: -1516728237529533747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_29
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 442
+        width: 226
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480bdb88d115fb2c0800000000000000
+      internalID: -4413719922509762428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_30
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 445
+        width: 127
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c293a690fe531fa90800000000000000
+      internalID: -7281979821709969108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_31
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 458
+        width: 153
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214d48ded2553d0a0800000000000000
+      internalID: -6858044151808338926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_32
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 558
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360bda0531e04ccc0800000000000000
+      internalID: -3691810318416236445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_33
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 267
+        width: 216
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6e39dfe69cd14d0800000000000000
+      internalID: -3162149884806306059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_34
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 459
+        width: 59
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0240bba0a556e1560800000000000000
+      internalID: 7286372684533531680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_35
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 472
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43234c1e70bacd830800000000000000
+      internalID: 4097337811341161012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_36
+      rect:
+        serializedVersion: 2
+        x: 3562
+        y: 493
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d240bbbd855c2d0800000000000000
+      internalID: -3259101054573990605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_37
+      rect:
+        serializedVersion: 2
+        x: 4224
+        y: 504
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a660d006d25b640800000000000000
+      internalID: 5095028443998218805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_38
+      rect:
+        serializedVersion: 2
+        x: 5306
+        y: 504
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28458de8f624565a0800000000000000
+      internalID: -6528739037898320766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_39
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 269
+        width: 166
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2239037184bd8b560800000000000000
+      internalID: 7329849496218669858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_40
+      rect:
+        serializedVersion: 2
+        x: 2548
+        y: 439
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2f30838358603f0800000000000000
+      internalID: -934913396128353599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_41
+      rect:
+        serializedVersion: 2
+        x: 2830
+        y: 287
+        width: 123
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ae6dd13c03d0120800000000000000
+      internalID: 2381613392526240369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_42
+      rect:
+        serializedVersion: 2
+        x: 3783
+        y: 460
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b079030c83fb889c0800000000000000
+      internalID: -3924676824789903605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_43
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 210
+        width: 265
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc3c9b02cd9f980800000000000000
+      internalID: -8504524388198789331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_44
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 174
+        width: 322
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aa441fa3ecd95f0800000000000000
+      internalID: -748215210522400112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_45
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 317
+        width: 101
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19ea3e2fb52ae4b0800000000000000
+      internalID: -5410470499287635685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_46
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 219
+        width: 126
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a9aa7da1048f270800000000000000
+      internalID: 8284441998579636763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_47
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 340
+        width: 120
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5be5e7248821e20800000000000000
+      internalID: 3319865694494832088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_48
+      rect:
+        serializedVersion: 2
+        x: 2703
+        y: 308
+        width: 43
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697f2d76fd1cf7de0800000000000000
+      internalID: -1333133799414630506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_49
+      rect:
+        serializedVersion: 2
+        x: 2792
+        y: 309
+        width: 96
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bc0ff5b48ac96a0800000000000000
+      internalID: -6441088325361022152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_50
+      rect:
+        serializedVersion: 2
+        x: 3641
+        y: 387
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdd50f9dd6164e70800000000000000
+      internalID: 9098985238260211126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_51
+      rect:
+        serializedVersion: 2
+        x: 3789
+        y: 343
+        width: 23
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b76438f5e8aac20800000000000000
+      internalID: 3218541424585112390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_52
+      rect:
+        serializedVersion: 2
+        x: 3893
+        y: 370
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93b3f67333f78b00800000000000000
+      internalID: 830900058637710234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_53
+      rect:
+        serializedVersion: 2
+        x: 3996
+        y: 315
+        width: 36
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9ef340ddf148e10800000000000000
+      internalID: 2198917552183175663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_54
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 300
+        width: 146
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa28798349a64550800000000000000
+      internalID: 6144784849127877375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_55
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 308
+        width: 77
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9286d905c057b3f50800000000000000
+      internalID: 6862207152981633065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_56
+      rect:
+        serializedVersion: 2
+        x: 3506
+        y: 267
+        width: 32
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a8b91535bf100e0800000000000000
+      internalID: -2305285198966977969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_57
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 338
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b4dded314dd3890800000000000000
+      internalID: -7476586624556643454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_58
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 304
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aa12388d13a8d90800000000000000
+      internalID: -7094803456986076601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_59
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 62
+        width: 29
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecb78306d5d22570800000000000000
+      internalID: 8440543766804675820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_60
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 144
+        width: 108
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffade9fd39bdf88e0800000000000000
+      internalID: -1688889907082241281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_61
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 142
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53770dcbab313ef90800000000000000
+      internalID: -6925670109213067467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_62
+      rect:
+        serializedVersion: 2
+        x: 2567
+        y: 157
+        width: 164
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6364003ae4b9a22c0800000000000000
+      internalID: -4455578119285225930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_63
+      rect:
+        serializedVersion: 2
+        x: 3687
+        y: 162
+        width: 79
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae9e972b84b1e370800000000000000
+      internalID: 8350153693879770792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: __flying_bomb_red_explode_64
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 64
+        width: 17
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6d87d7072a27040800000000000000
+      internalID: 4643952769797510871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      __flying_bomb_red_explode_0: 2225097438514367277
+      __flying_bomb_red_explode_1: 1309967269067206484
+      __flying_bomb_red_explode_10: -9102661155103311086
+      __flying_bomb_red_explode_11: 8268222729685090122
+      __flying_bomb_red_explode_12: 8278709774446809114
+      __flying_bomb_red_explode_13: 8874553413011568702
+      __flying_bomb_red_explode_14: -6932175330775809299
+      __flying_bomb_red_explode_15: 7879280272854162349
+      __flying_bomb_red_explode_16: 5455335269471968089
+      __flying_bomb_red_explode_17: 225153049290732176
+      __flying_bomb_red_explode_18: 881219171124423186
+      __flying_bomb_red_explode_19: 2860470624703202272
+      __flying_bomb_red_explode_2: -7071875376060581210
+      __flying_bomb_red_explode_20: -6554042342378204635
+      __flying_bomb_red_explode_21: 2951831895462601477
+      __flying_bomb_red_explode_22: -2835519117424522168
+      __flying_bomb_red_explode_23: -7815092026893406066
+      __flying_bomb_red_explode_24: -3493707328661215895
+      __flying_bomb_red_explode_25: 370776861422315528
+      __flying_bomb_red_explode_26: 298224677414641868
+      __flying_bomb_red_explode_27: 3659558480414477584
+      __flying_bomb_red_explode_28: -1516728237529533747
+      __flying_bomb_red_explode_29: -4413719922509762428
+      __flying_bomb_red_explode_3: -2878930978057307952
+      __flying_bomb_red_explode_30: -7281979821709969108
+      __flying_bomb_red_explode_31: -6858044151808338926
+      __flying_bomb_red_explode_32: -3691810318416236445
+      __flying_bomb_red_explode_33: -3162149884806306059
+      __flying_bomb_red_explode_34: 7286372684533531680
+      __flying_bomb_red_explode_35: 4097337811341161012
+      __flying_bomb_red_explode_36: -3259101054573990605
+      __flying_bomb_red_explode_37: 5095028443998218805
+      __flying_bomb_red_explode_38: -6528739037898320766
+      __flying_bomb_red_explode_39: 7329849496218669858
+      __flying_bomb_red_explode_4: -6100526658607785594
+      __flying_bomb_red_explode_40: -934913396128353599
+      __flying_bomb_red_explode_41: 2381613392526240369
+      __flying_bomb_red_explode_42: -3924676824789903605
+      __flying_bomb_red_explode_43: -8504524388198789331
+      __flying_bomb_red_explode_44: -748215210522400112
+      __flying_bomb_red_explode_45: -5410470499287635685
+      __flying_bomb_red_explode_46: 8284441998579636763
+      __flying_bomb_red_explode_47: 3319865694494832088
+      __flying_bomb_red_explode_48: -1333133799414630506
+      __flying_bomb_red_explode_49: -6441088325361022152
+      __flying_bomb_red_explode_5: -7408033440744484231
+      __flying_bomb_red_explode_50: 9098985238260211126
+      __flying_bomb_red_explode_51: 3218541424585112390
+      __flying_bomb_red_explode_52: 830900058637710234
+      __flying_bomb_red_explode_53: 2198917552183175663
+      __flying_bomb_red_explode_54: 6144784849127877375
+      __flying_bomb_red_explode_55: 6862207152981633065
+      __flying_bomb_red_explode_56: -2305285198966977969
+      __flying_bomb_red_explode_57: -7476586624556643454
+      __flying_bomb_red_explode_58: -7094803456986076601
+      __flying_bomb_red_explode_59: 8440543766804675820
+      __flying_bomb_red_explode_6: -7851513123052972187
+      __flying_bomb_red_explode_60: -1688889907082241281
+      __flying_bomb_red_explode_61: -6925670109213067467
+      __flying_bomb_red_explode_62: -4455578119285225930
+      __flying_bomb_red_explode_63: 8350153693879770792
+      __flying_bomb_red_explode_64: 4643952769797510871
+      __flying_bomb_red_explode_7: -8065017352216422624
+      __flying_bomb_red_explode_8: 5804768731179212691
+      __flying_bomb_red_explode_9: 1652763827440199458
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -46,8 +46,8 @@ public class FlappyMachineController : MonoBehaviour
         if (_animator != null)
             _animator.SetBool("IsFlying", flying);
 
-        float target = flying ? 14f : -26f;
-        float degreesPerSecond = flying ? 160f : 200f;
+        float target = flying ? 6f : -10f;
+        float degreesPerSecond = flying ? 80f : 100f;
         _angle = Mathf.MoveTowards(_angle, target, degreesPerSecond * Time.deltaTime);
         if (_sprite != null)
             _sprite.localRotation = Quaternion.Euler(0f, 0f, _angle);
